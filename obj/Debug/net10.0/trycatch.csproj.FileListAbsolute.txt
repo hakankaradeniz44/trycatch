@@ -1,0 +1,14 @@
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/bin/Debug/net10.0/trycatch
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/bin/Debug/net10.0/trycatch.deps.json
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/bin/Debug/net10.0/trycatch.runtimeconfig.json
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/bin/Debug/net10.0/trycatch.dll
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/bin/Debug/net10.0/trycatch.pdb
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/trycatch.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/trycatch.AssemblyInfoInputs.cache
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/trycatch.AssemblyInfo.cs
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/trycatch.csproj.CoreCompileInputs.cache
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/trycatch.dll
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/refint/trycatch.dll
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/trycatch.pdb
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/trycatch.genruntimeconfig.cache
+/Users/hakan.karadeniz/Desktop/Hakan/trycatch/obj/Debug/net10.0/ref/trycatch.dll
